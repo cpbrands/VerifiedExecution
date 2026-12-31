@@ -18,6 +18,20 @@ superseded_by: null
 
 This changelog records repository-wide semantic, governance, status, and structural changes. Specification-specific changelogs remain authoritative for changes to their specifications.
 
+## Proposed (effective date unassigned) — Continued-execution interchangeability
+
+**Draft revision entry; effective date unassigned.** Prepared 2026-12-30. No activation or change to prior claims follows from Draft publication.
+
+- **Specification:** CONFORMANCE section 5.3.
+- **Version:** 0.2 Draft to allocated 0.3-draft.1 Draft; effective applicability unassigned.
+- **Classification:** Class B, only a prospective, separately versioned compatible semantic extension.
+- **Summary:** Require assessment disclosure of material differences outside the seven VE-006 section 18 premises in every applicable assessment under the new regime; require declaration and proof of the capability whenever asserted, regardless of label.
+- **Affected semantics:** Preserve material history, lawful operations and decisions, evidence obligations and material failure distinctions throughout every finite continuation within scope, including covered recovery differences. Interchangeability confers no execution or retry authority.
+- **Compatibility:** Earlier claims and bindings remain governed by their original terms. Historical replay concerns the history being evaluated; actual execution resumption requires current-head and attempt reconciliation as applicable. VE-006 section 18 is unchanged. Return any prior compatibility loss for Class C assessment.
+- **RFC:** [RFC-015](rfcs/RFC-015-continued-execution-interchangeability.md), accepted for recorded design.
+- **ADR:** [ADR-015](adrs/ADR-015-continued-execution-interchangeability.md), accepted for recorded design.
+- **Effective date:** Reserved. Permanent references allocated; [compatibility](rfcs/support/RFC-015-compatibility.md), [invariants](rfcs/support/RFC-015-invariants.md) and [changelog support](rfcs/support/RFC-015-changelog-entry.md) are informative.
+
 ## 2026-09-13 — Canonical Rule semantic-boundary correction
 
 - **Decision:** Accepted ADR-013 partially supersedes the seven-field canonical
